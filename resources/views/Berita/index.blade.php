@@ -1,0 +1,15 @@
+<x-header />
+<div class="container">
+    <h2>Berita Sekolah</h2>
+    @if(session('success'))
+    <div class="alert alert-success">
+    {{ session('success') }}
+    </div> @endif
+
+    <p><strong>Judul</strong><br>{{ $berita->berita ?? '-' }}</p>
+    <p><strong>Gambar</strong><br>{{ $berita->gambar ?? '-' }}</p>
+     <p><strong>Isi</strong><br>{{ $berita->isi ?? '-' }}</p>
+
+     <a href="{{ route('berita.edit') }}" class="btn btn-warning">Edit profil</a>
+</div>
+@endsection
