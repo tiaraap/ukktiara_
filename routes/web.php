@@ -1,7 +1,9 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controller\BeritaController;
+use App\Http\Controllers\BeritaController;
+use App\Http\Controllers\EsktrakulikulerController;
+
 
 Route::get('/', function () {
     return view('index');
@@ -21,5 +23,6 @@ Route::get('/galeri', function () {
 
 
 // Route::middleware(['auth','admin',])->group(function () {
-Route::get('berita', [BeritaController::class, 'index'])->name('berita.index');
+Route::get('/berita', [BeritaController::class, 'index']);
+Route::get('/ekstrakulikuler', [EsktrakulikulerController::class, 'index']);
 // });
